@@ -2,11 +2,11 @@
 
 A GitHub Actions workflow that builds a Flutter iOS app on a cloud Mac and attaches the `.ipa` to a GitHub release. No local Mac or Xcode session needed.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
-![Platform](https://img.shields.io/badge/platform-iOS-000000?logo=apple&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+![Flutter](.github/badges/flutter.svg)
+![Dart](.github/badges/dart.svg)
+![GitHub Actions](.github/badges/github-actions.svg)
+![Platform](.github/badges/platform-ios.svg)
+![License: MIT](.github/badges/license-mit.svg)
 
 <p align="center">
   <img src="docs/media/demo.gif" alt="Demo: the iOS build workflow runs step by step and publishes an .ipa release" width="720">
