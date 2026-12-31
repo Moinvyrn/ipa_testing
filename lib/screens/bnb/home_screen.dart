@@ -4,7 +4,6 @@ import 'package:jol_app/screens/dashboard/dashboard_screen.dart';
 import 'package:jol_app/screens/dashboard/notification_screen.dart';
 import 'package:jol_app/screens/score%20board/score_board_screen.dart';
 import 'package:jol_app/screens/settings/account_screen.dart';
-import 'package:material_design_icons_flutter/material_design_icons_flutter.dart';
 
 import '../Affiliates/affiliates_screen.dart';
 import '../group/group_screen.dart';
@@ -362,11 +361,11 @@ class _HomeScreenState extends State<HomeScreen> {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                _navItem("History", MdiIcons.history, 0),
-                _navItem("Affiliates", MdiIcons.podium, 1),
+                _navItem("History", Icons.history, 0),
+                _navItem("Affiliates", Icons.leaderboard, 1),
                 const SizedBox(width: 60), // Space for center button
-                _navItem("Group", MdiIcons.accountGroupOutline, 3),
-                _navItem("Scores", MdiIcons.scoreboardOutline, 4),
+                _navItem("Group", Icons.group_outlined, 3),
+                _navItem("Scores", Icons.scoreboard_outlined, 4),
               ],
             ),
           ),
@@ -392,7 +391,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                     child: Center(
                       child: Icon(
-                        _selectedIndex == 2 ? MdiIcons.play : MdiIcons.playOutline,
+                        _selectedIndex == 2 ? Icons.play_arrow : Icons.play_arrow_outlined,
                         size: 38,
                         color: const Color(0xFFF82A87),
                       ),
